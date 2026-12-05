@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Room Booking</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>UH Sugar Land Student Center</h1>
+    </header>
+
+    <nav>
+        <button id="menuButton">Menu</button>
+
+        <ul id="navMenu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="FAQ.html">FAQ</a></li>
+            <li><a href="roombooking.html">Room Booking</a></li>
+            <li><a href="reference.html">Reference</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Book a Room</h2>
+
+            <p>Fill out the form below to book a room at the Student Center.</p>
+
+            <form id="bookingForm">
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">UH Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="room">Select a Room:</label>
+                <select id="room" name="room" required>
+                    <option value="">Select a room</option>
+                    <option value="Room 1">Room 1</option>
+                    <option value="Room 2">Room 2</option>
+                    <option value="Room 3">Room 3</option>
+                    <option value="Room 4">Room 4</option>
+                    <option value="Room 5">Room 5</option>
+                </select>
+
+                <label for="date">Booking Date:</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="time">Booking Time:</label>
+                <select id="time" name="time" required>
+                    <option value="">Select a time</option>
+                    <option value="09:00">9:00 AM - 10:00 AM</option>
+                    <option value="10:00">10:00 AM - 11:00 AM</option>
+                    <option value="11:00">11:00 AM - 12:00 PM</option>
+                    <option value="12:00">12:00 PM - 1:00 PM</option>
+                    <option value="13:00">1:00 PM - 2:00 PM</option>
+                    <option value="14:00">2:00 PM - 3:00 PM</option>
+                    <option value="15:00">3:00 PM - 4:00 PM</option>
+                    <option value="16:00">4:00 PM - 5:00 PM</option>
+                </select>
+
+                <button type="submit">Book Room</button>
+
+                <p id="bookingMessage" role="status"></p>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 UH Sugar Land Student Center</p>
+    </footer>
+
+</body>
+</html>

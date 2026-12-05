@@ -1,0 +1,213 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: white;
+    color: black;
+}
+
+header {
+    background-color: #C8102E;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    background-color: black;
+    padding: 15px;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+#menuButton {
+    display: none;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 30px;
+    padding: 20px;
+}
+
+h2 {
+    color: #C8102E;
+}
+
+p {
+    line-height: 1.6;
+}
+
+.bookingButton {
+    display: inline-block;
+    background-color: #C8102E;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.bookingButton:hover {
+    background-color: #960C22;
+}
+
+footer {
+    background-color: #C8102E;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width: 600px) {
+    #menuButton {
+        display: block;
+        background-color: black;
+        color: white;
+        border: 1px solid white;
+        padding: 10px;
+        cursor: pointer;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+        padding-top: 15px;
+    }
+
+    nav ul.show {
+        display: flex;
+    }
+}
+
+details {
+    background-color: #F2F2F2;
+    border: 1px solid #CCCCCC;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+summary {
+    font-weight: bold;
+    cursor: pointer;
+}
+
+summary:hover {
+    color: #C8102E;
+}
+
+details p {
+    margin-bottom: 0;
+}
+
+form {
+    max-width: 500px;
+    background-color: #F2F2F2;
+    padding: 25px;
+    border: 1px solid #CCCCCC;
+    border-radius: 5px;
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #CCCCCC;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+form button {
+    background-color: #C8102E;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #960C22;
+}
+
+#bookingMessage {
+    font-weight: bold;
+}
+
+.referenceList {
+    padding-left: 25px;
+}
+
+.referenceList li {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.referenceList a {
+    color: #C8102E;
+}
+
+h3 {
+    color: black;
+    margin-top: 25px;
+}
+.referenceList {
+    padding-left: 25px;
+}
+
+.referenceList li {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.referenceList a {
+    color: #C8102E;
+}
+
+h3 {
+    color: black;
+    margin-top: 25px;
+}
+.campusImage {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    display: block;
+    margin: 20px 0;
+    border-radius: 5px;
+}
